@@ -1,0 +1,11 @@
+.idea
+.git
+target
+frontend/node_modules
+frontend/dist
+frontend/.angular
+frontend/test-results
+frontend/playwright-report
+**/.env
+**/.env.*
+!**/.env.example
